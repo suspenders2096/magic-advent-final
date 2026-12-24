@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="-8" x2="0" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a47245"/>
+      <stop offset="0.35" stop-color="#5b3820"/>
+      <stop offset="0.7" stop-color="#2a170c"/>
+      <stop offset="1" stop-color="#150a05"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="-9" x2="0" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe6a6"/>
+      <stop offset="0.3" stop-color="#d6a456"/>
+      <stop offset="0.65" stop-color="#8c5c27"/>
+      <stop offset="1" stop-color="#4a2a0e"/>
+    </linearGradient>
+    <radialGradient id="gem" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff1c4"/>
+      <stop offset="0.35" stop-color="#f2a93b"/>
+      <stop offset="1" stop-color="#9a4a0c"/>
+    </radialGradient>
+    <path id="outline" d="M0 0 Q14 -0.9 30 -2.2 L48 -3.4 L52 -4.2 Q55 -5 57 -5.4 Q61 -6.8 64 -7.3 Q67 -7.3 69 -6 Q71 -5 72 -5.2 Q74 -6.9 79 -7.8 L83 -7.3 Q87.5 -5 87.5 0 Q87.5 5 83 7.3 L79 7.8 Q74 6.9 72 5.2 Q71 5 69 6 Q67 7.3 64 7.3 Q61 6.8 57 5.4 Q55 5 52 4.2 L48 3.4 L30 2.2 Q14 0.9 0 0 Z"/>
+  </defs>
+  <g transform="translate(3 3) rotate(45)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- светлый ореол по силуэту + тёмный контур: палочка видна и на тёмной ёлке, и на светлом -->
+    <use href="#outline" fill="none" stroke="#ffe2a8" stroke-opacity="0.32" stroke-width="3.6"/>
+    <use href="#outline" fill="#1a0e07" stroke="#070402" stroke-opacity="0.95" stroke-width="2"/>
+    <!-- дерево -->
+    <use href="#outline" fill="url(#wood)"/>
+    <!-- контрастные блики и тени древесины -->
+    <path d="M0.8 -0.05 Q14 -0.8 30 -1.9 L48 -3" fill="none" stroke="#e0b787" stroke-opacity="0.85" stroke-width="0.8"/>
+    <path d="M0.8 0.25 Q14 0.5 30 1.5 L48 2.6" fill="none" stroke="#0b0603" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M57.5 -4.6 Q62 -6 65 -6.4 Q68 -6.3 70 -5.3" fill="none" stroke="#e3b685" stroke-opacity="0.8" stroke-width="0.9"/>
+    <path d="M74 -6 Q78 -7 82 -6.6" fill="none" stroke="#e3b685" stroke-opacity="0.75" stroke-width="0.9"/>
+    <!-- резной рельеф рукоятки: желобки и поперечные насечки -->
+    <path d="M58 -2.6 Q64 -4.2 70 -2.6 M58 2.6 Q64 4.2 70 2.6" fill="none" stroke="#0a0502" stroke-opacity="0.8" stroke-width="0.9"/>
+    <path d="M58 -1.7 Q64 -3.3 70 -1.7 M58 3.5 Q64 5.1 70 3.5" fill="none" stroke="#c18f5c" stroke-opacity="0.5" stroke-width="0.5"/>
+    <path d="M61.6 -6 L61.6 6 M66.8 -6.4 L66.8 6.4" fill="none" stroke="#0a0502" stroke-opacity="0.75" stroke-width="0.9"/>
+    <path d="M62.3 -5.8 L62.3 5.8 M67.5 -6.2 L67.5 6.2" fill="none" stroke="#c18f5c" stroke-opacity="0.45" stroke-width="0.5"/>
+    <path d="M74.6 -7 Q77.4 0 74.6 7 M77.2 -7.6 Q80 0 77.2 7.6" fill="none" stroke="#0a0502" stroke-opacity="0.7" stroke-width="0.8"/>
+    <!-- бронзовые детали -->
+    <rect x="47" y="-4.7" width="4.4" height="9.4" rx="1.4" fill="url(#bronze)" stroke="#3a210a" stroke-width="0.6"/>
+    <rect x="55.4" y="-6" width="2.8" height="12" rx="1.2" fill="url(#bronze)" stroke="#3a210a" stroke-width="0.6"/>
+    <rect x="69.6" y="-6.5" width="3" height="13" rx="1.3" fill="url(#bronze)" stroke="#3a210a" stroke-width="0.6"/>
+    <rect x="80" y="-8.3" width="3" height="16.6" rx="1.4" fill="url(#bronze)" stroke="#3a210a" stroke-width="0.6"/>
+    <g fill="#e8be72" stroke="#4a2a0e" stroke-width="0.4">
+      <circle cx="64.2" cy="0" r="1.1"/>
+      <circle cx="59.2" cy="0" r="0.8"/>
+      <circle cx="75.9" cy="-3.4" r="0.8"/>
+      <circle cx="75.9" cy="3.4" r="0.8"/>
+    </g>
+    <!-- навершие с янтарным камнем -->
+    <path d="M82.4 -8 Q88.4 -5.6 88.4 0 Q88.4 5.6 82.4 8 Z" fill="url(#bronze)" stroke="#3a210a" stroke-width="0.6"/>
+    <circle cx="85.2" cy="0" r="2.5" fill="url(#gem)" stroke="#5a2d08" stroke-width="0.5"/>
+    <circle cx="84.5" cy="-0.8" r="0.7" fill="#fffbe8" fill-opacity="0.9"/>
+    <!-- кончик: тёплый блик -->
+    <circle cx="0.5" cy="0" r="0.6" fill="#fff0c4"/>
+  </g>
+</svg>
